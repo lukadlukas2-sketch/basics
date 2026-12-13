@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="c9b7bd49-2096-473e-aebc-3221379c50ff" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/analyzescores.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/countGeneral.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/get distincetnumber.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/index.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/package.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/reverseArray.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/selsctionsort.js" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="JavaScript File" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0" />
+      <entry key="S5" value="1.0000000032651146" />
+      <entry key="S10" value="1.0000802955608217" />
+      <entry key="S30" value="1.0684279253600115" />
+      <entry key="S60" value="1.3826695098402242" />
+      <entry key="M2" value="2.1866283229500105" />
+      <entry key="M5" value="5.565624648761952" />
+      <entry key="M10" value="10.01007940846192" />
+      <entry key="M15" value="12.81652085655925" />
+      <entry key="M30" value="19.93795486268446" />
+      <entry key="H1" value="41.06779570701243" />
+      <entry key="H2" value="90.88038105331093" />
+      <entry key="H4" value="157.94056297584223" />
+      <entry key="D1" value="270.12180265895495" />
+      <entry key="W1" value="298.02580670514243" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="1.1159864388871955E-79" />
+      <entry key="S2" value="1.8282056864859476E-20" />
+      <entry key="S5" value="1.3192411080728174E-8" />
+      <entry key="S10" value="1.3437377453675482E-4" />
+      <entry key="S30" value="0.07936612063854306" />
+      <entry key="S60" value="0.4785842685893312" />
+      <entry key="M2" value="1.5397186381263257" />
+      <entry key="M5" value="4.724843919241635" />
+      <entry key="M10" value="8.201254707627918" />
+      <entry key="M15" value="10.345310312129799" />
+      <entry key="M30" value="15.951163349092575" />
+      <entry key="H1" value="30.644018345484945" />
+      <entry key="H2" value="63.404162561032024" />
+      <entry key="H4" value="108.31520870113461" />
+      <entry key="D1" value="185.83181987718365" />
+      <entry key="W1" value="205.4835854244063" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="2.984961615459153E-4" />
+      <entry key="MS500" value="0.19723671021311628" />
+      <entry key="S2" value="0.6664183355229675" />
+      <entry key="S5" value="0.8501563090183621" />
+      <entry key="S10" value="0.9222402579975092" />
+      <entry key="S30" value="1.118548753389906" />
+      <entry key="S60" value="1.8401499638266763" />
+      <entry key="M2" value="3.704492135372661" />
+      <entry key="M5" value="10.257725038505487" />
+      <entry key="M10" value="18.177392504744883" />
+      <entry key="M15" value="23.131281265798258" />
+      <entry key="M30" value="35.863082378240094" />
+      <entry key="H1" value="71.68474187016592" />
+      <entry key="H2" value="154.2561467272637" />
+      <entry key="H4" value="266.23164577740187" />
+      <entry key="D1" value="455.9467649630547" />
+      <entry key="W1" value="503.5083097498216" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 7,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3NMxzMezl9eKackhdEA0RTAi13g" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;Node.js.analyzescores.js.executor&quot;: &quot;Run&quot;,
+    &quot;Node.js.assignGrades.js.executor&quot;: &quot;Run&quot;,
+    &quot;Node.js.calculateEven.js.executor&quot;: &quot;Run&quot;,
+    &quot;Node.js.containsvalue.js.executor&quot;: &quot;Run&quot;,
+    &quot;Node.js.countGeneral.js.executor&quot;: &quot;Run&quot;,
+    &quot;Node.js.get distincetnumber.js.executor&quot;: &quot;Run&quot;,
+    &quot;Node.js.getSecondsmallest.js.executor&quot;: &quot;Run&quot;,
+    &quot;Node.js.index.js.executor&quot;: &quot;Run&quot;,
+    &quot;Node.js.reverseArray.js.executor&quot;: &quot;Run&quot;,
+    &quot;Node.js.selsctionsort.js.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;javascript.preferred.runtime.type.id&quot;: &quot;node&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;
+  }
+}</component>
+  <component name="RunManager" selected="Node.js.countGeneral.js">
+    <configuration name="analyzescores.js" type="NodeJSConfigurationType" temporary="true" nameIsGenerated="true" path-to-js-file="$PROJECT_DIR$/analyzescores.js" working-dir="$PROJECT_DIR$">
+      <method v="2" />
+    </configuration>
+    <configuration name="countGeneral.js" type="NodeJSConfigurationType" temporary="true" nameIsGenerated="true" path-to-js-file="$PROJECT_DIR$/countGeneral.js" working-dir="$PROJECT_DIR$">
+      <method v="2" />
+    </configuration>
+    <configuration name="get distincetnumber.js" type="NodeJSConfigurationType" temporary="true" nameIsGenerated="true" path-to-js-file="$PROJECT_DIR$/get distincetnumber.js" working-dir="$PROJECT_DIR$">
+      <method v="2" />
+    </configuration>
+    <configuration name="reverseArray.js" type="NodeJSConfigurationType" temporary="true" nameIsGenerated="true" path-to-js-file="$PROJECT_DIR$/reverseArray.js" working-dir="$PROJECT_DIR$">
+      <method v="2" />
+    </configuration>
+    <configuration name="selsctionsort.js" type="NodeJSConfigurationType" temporary="true" nameIsGenerated="true" path-to-js-file="$PROJECT_DIR$/selsctionsort.js" working-dir="$PROJECT_DIR$">
+      <method v="2" />
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Node.js.countGeneral.js" />
+        <item itemvalue="Node.js.get distincetnumber.js" />
+        <item itemvalue="Node.js.selsctionsort.js" />
+        <item itemvalue="Node.js.reverseArray.js" />
+        <item itemvalue="Node.js.analyzescores.js" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-js-predefined-d6986cc7102b-56aff7b04f6f-JavaScript-WS-263.7307.348" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="c9b7bd49-2096-473e-aebc-3221379c50ff" name="Changes" comment="" />
+      <created>1797070998367</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1797070998367</updated>
+      <workItem from="1797071004922" duration="2646000" />
+      <workItem from="1797077961626" duration="10005000" />
+      <workItem from="1797158191593" duration="6870000" />
+      <workItem from="1797169902314" duration="10000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
